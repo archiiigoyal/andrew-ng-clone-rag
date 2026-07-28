@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+sentence-transformers
+chromadb
+rank-bm25
+python-dotenv
+pypdf
+PyMuPDF
+beautifulsoup4
+requests
+SpeechRecognition
+edge-tts
+langchain-text-splitters
